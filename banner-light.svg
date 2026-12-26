@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7FEE7"/><stop offset="1" stop-color="#F3F4F6"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#4D7C0F" stroke-opacity=".13"/></pattern>
+</defs>
+<rect width="1200" height="380" rx="26" fill="url(#bg)"/><rect width="1200" height="380" rx="26" fill="url(#grid)"/>
+<circle cx="1015" cy="150" r="150" fill="#84CC16" opacity=".10"/>
+<circle cx="1015" cy="150" r="112" fill="none" stroke="#4D7C0F" stroke-opacity=".45" stroke-width="2"/>
+<circle cx="1015" cy="150" r="78" fill="none" stroke="#4D7C0F" stroke-opacity=".32" stroke-width="2"/>
+<circle cx="1015" cy="150" r="12" fill="#4D7C0F"/>
+<g font-family="monospace"><text x="78" y="91" font-size="18" letter-spacing="5" fill="#4D7C0F">HELLO, WORLD / I'M</text><text x="78" y="190" font-size="86" font-weight="bold" fill="#171717" font-family="Arial">AJAY</text><text x="82" y="242" font-size="25" fill="#374151" font-family="Arial">STUDENT DEVELOPER</text><text x="82" y="300" font-size="17" fill="#4D7C0F">JAVA  ·  PYTHON  ·  AI  ·  WEB</text></g>
+<path d="M900 285h220" stroke="#4D7C0F" stroke-opacity=".6" stroke-width="2" stroke-dasharray="5 9"/>
+<g fill="#4D7C0F"><circle cx="900" cy="285" r="4"/><circle cx="1120" cy="285" r="4"/></g>
+<text x="82" y="344" fill="#6B7280" font-family="monospace" font-size="13">BUILDING IDEAS INTO REAL PROJECTS_</text>
+</svg>

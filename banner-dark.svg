@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b120b"/><stop offset="1" stop-color="#171717"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A3E635" stroke-opacity=".10"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="380" rx="26" fill="url(#bg)"/><rect width="1200" height="380" rx="26" fill="url(#grid)"/>
+<circle cx="1015" cy="150" r="150" fill="#A3E635" opacity=".06"/>
+<circle cx="1015" cy="150" r="112" fill="none" stroke="#A3E635" stroke-opacity=".45" stroke-width="2"/>
+<circle cx="1015" cy="150" r="78" fill="none" stroke="#A3E635" stroke-opacity=".32" stroke-width="2"/>
+<circle cx="1015" cy="150" r="12" fill="#A3E635" filter="url(#glow)"/>
+<g fill="#A3E635" font-family="monospace"><text x="78" y="91" font-size="18" letter-spacing="5">HELLO, WORLD / I'M</text><text x="78" y="190" font-size="86" font-weight="bold" fill="#F5F5F5" font-family="Arial">AJAY</text><text x="82" y="242" font-size="25" fill="#D1D5DB" font-family="Arial">STUDENT DEVELOPER</text><text x="82" y="300" font-size="17">JAVA  ·  PYTHON  ·  AI  ·  WEB</text></g>
+<path d="M900 285h220" stroke="#A3E635" stroke-opacity=".6" stroke-width="2" stroke-dasharray="5 9"/>
+<g fill="#A3E635"><circle cx="900" cy="285" r="4"/><circle cx="1120" cy="285" r="4"/></g>
+<text x="82" y="344" fill="#9CA3AF" font-family="monospace" font-size="13">BUILDING IDEAS INTO REAL PROJECTS_</text>
+</svg>
